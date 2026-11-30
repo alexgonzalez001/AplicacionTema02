@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondoMain"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/fondoMain"
+        tools:context=".MainActivity">
+
+        <ProgressBar
+            android:id="@+id/pbCargaMain"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:indeterminateTint="@color/textoPrincipal"
+            android:visibility="visible"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/contenedorPrincipal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvTituloMain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="80dp"
+                android:text="App Multifuncion"
+                android:textColor="@color/textoPrincipal"
+                android:textSize="30sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvCumpleMain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/blanco"
+                android:textSize="14sp"
+                android:textStyle="italic"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvTituloMain" />
+
+            <ImageView
+                android:id="@+id/fotoMain"
+                android:layout_width="200dp"
+                android:layout_height="120dp"
+                android:layout_marginTop="16dp"
+                android:contentDescription="Imagen principal"
+                android:src="@drawable/imagen_centro_main"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvCumpleMain" />
+
+            <Button
+                android:id="@+id/btnLlamada"
+                android:layout_width="130dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="@color/textoPrincipal"
+                android:text="Llamada telefonica"
+                android:textColor="@color/negro"
+                app:cornerRadius="0dp"
+                app:layout_constraintEnd_toStartOf="@+id/btnURL"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/fotoMain" />
+
+            <Button
+                android:id="@+id/btnURL"
+                android:layout_width="130dp"
+                android:layout_height="55dp"
+                android:backgroundTint="@color/textoPrincipal"
+                android:text="Abrir URL"
+                android:textColor="@color/negro"
+                app:cornerRadius="0dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/btnLlamada"
+                app:layout_constraintTop_toTopOf="@+id/btnLlamada" />
+
+            <Button
+                android:id="@+id/btnTiempo"
+                android:layout_width="130dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/textoPrincipal"
+                android:text="El Tiempo"
+                android:textColor="@color/negro"
+                app:cornerRadius="0dp"
+                app:layout_constraintEnd_toEndOf="@+id/btnLlamada"
+                app:layout_constraintStart_toStartOf="@+id/btnLlamada"
+                app:layout_constraintTop_toBottomOf="@+id/btnLlamada" />
+
+            <Button
+                android:id="@+id/btnAlarma"
+                android:layout_width="130dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/textoPrincipal"
+                android:text="Alarma"
+                android:textColor="@color/negro"
+                app:cornerRadius="0dp"
+                app:layout_constraintEnd_toEndOf="@+id/btnURL"
+                app:layout_constraintStart_toStartOf="@+id/btnURL"
+                app:layout_constraintTop_toBottomOf="@+id/btnURL" />
+
+            <Button
+                android:id="@+id/btnDados"
+                android:layout_width="130dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/textoPrincipal"
+                android:text="Dados"
+                android:textColor="@color/negro"
+                app:cornerRadius="0dp"
+                app:layout_constraintEnd_toEndOf="@+id/btnTiempo"
+                app:layout_constraintStart_toStartOf="@+id/btnTiempo"
+                app:layout_constraintTop_toBottomOf="@+id/btnTiempo" />
+
+            <Button
+                android:id="@+id/btnChistes"
+                android:layout_width="130dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/textoPrincipal"
+                android:text="Chistes"
+                android:textColor="@color/negro"
+                app:cornerRadius="0dp"
+                app:layout_constraintEnd_toEndOf="@+id/btnAlarma"
+                app:layout_constraintStart_toStartOf="@+id/btnAlarma"
+                app:layout_constraintTop_toBottomOf="@+id/btnAlarma" />
+
+            <Button
+                android:id="@+id/btnVolverConfig"
+                android:layout_width="270dp"
+                android:layout_height="55dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="24dp"
+                android:backgroundTint="@color/fondoConfig"
+                android:text="Volver a la configuración"
+                android:textColor="@color/negro"
+                app:cornerRadius="0dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/btnDados" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="negro">#FF000000</color>
+    <color name="blanco">#FFFFFFFF</color>
+    <color name="fondoConfig">#D32F2F</color>
+    <color name="textoPrincipal">#CCFF00</color>
+    <color name="fondoMain">#114294</color>
+</resources>

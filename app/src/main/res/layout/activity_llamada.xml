@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondoMain"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvTituloLlamada"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="Realizar llamada al numero guardado"
+        android:textAlignment="center"
+        android:textColor="@color/textoPrincipal"
+        android:textSize="30sp"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btnLlamar"
+        android:layout_width="170dp"
+        android:layout_height="155dp"
+        android:layout_marginTop="50dp"
+        android:backgroundTint="@color/textoPrincipal"
+        android:contentDescription="Llamar"
+        android:src="@drawable/outline_contact_phone_24"
+        app:cornerRadius="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTituloLlamada" />
+
+    <Button
+        android:id="@+id/btnVolverMain"
+        android:layout_width="220dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="70dp"
+        android:backgroundTint="@color/fondoConfig"
+        android:text="Volver al Panel"
+        android:textColor="@color/negro"
+        app:cornerRadius="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnLlamar" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
